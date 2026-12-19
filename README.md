@@ -1,4 +1,4 @@
-Ataca300 ups
+
 # 👋 Hola, soy roket 98 o Ataca300
 
 ### 🚀 diseño flujos | Industrial Software | AI Enthusiast y SaaS ERP
@@ -6,7 +6,6 @@ Ataca300 ups
 Construyo soluciones tecnológicas enfocadas en automatización, software industrial, inteligencia artificial y aplicaciones web modernas SaaS ERP Renders LumiAR
 
 ---
-
 ## ⚡ Sobre mí
 
 💻 Me gusta crear herramientas útiles que resuelvan problemas reales.
